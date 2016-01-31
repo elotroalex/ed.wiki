@@ -1,6 +1,6 @@
 
-# Ed-ms
+## Ed-ms
 - For Ed-manuscripts, use `<del>` and `<ins>` tags
 
-# To research
+## To research
 - item scope for literature? schema.org
